@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.titulo {
+    background: #002855;
+    color: white;
+    display: flex;
+    align-items: center; 
+    padding: 10px 20px;
+}
+
+.icon img {
+    width: 50px;
+    height: auto;
+    margin-right: 15px;
+}
+
+.enlaces {
+    margin-left: auto;
+    display: flex;
+    gap: 25px;
+}
+
+.enlaces a {
+    text-decoration: none;
+    color: azure;
+}
+
+.filtros {
+    margin: 10px;
+}
+
+.search, .list-desp {
+    padding: 5px;
+}
